@@ -1,6 +1,6 @@
 # OpiLink Privacy Policy
 
-Last updated: 4 November 2026
+Last updated: 10 November 2026
 
 OpiLink consists of an Apple Watch app, an Android companion app, and a push relay server, all operated by Luojia Jiang ("we"). This policy explains what data OpiLink handles and why.
 
@@ -27,16 +27,18 @@ The phone encrypts every notification with AES-256-GCM before sending it. While 
 
 ## Data passed through but not stored
 
-- **Notification content** (app name, title, text, available actions, and your phone's battery level) reaches the relay only as encrypted data. The relay can't decrypt it, forwards it to APNs immediately, and doesn't keep it. Apple handles push delivery under its own privacy policy.
+- **Notification content** (app name, title, text, sender picture, available actions, and your phone's battery level) reaches the relay only as encrypted data. The relay can't decrypt it, forwards it to APNs immediately, and doesn't keep it. Apple handles push delivery under its own privacy policy.
 - **IP addresses** are used briefly in memory to limit abuse (rate limiting) and aren't written to the app's logs. Standard web-server logs may record connection metadata for a short period for security and operations.
 
 ## Data that stays on your devices
 
 Calendar events, music and playback information, Find Phone commands, replies, and dismissals travel only between your phone and your watch over encrypted Bluetooth. Received notifications are stored on the watch until you dismiss them or unpair.
 
+If you turn on health sync, activity, heart, respiratory, sleep, mobility, hearing, mindfulness, state-of-mind and workout samples read from Apple Health travel only from your watch to your own paired phone over encrypted Bluetooth. They never go through the relay and are never sent to us. They are stored in the Android app's private storage. You can delete them in the companion app (Health → Manage data) by category, date range, or all at once, or by clearing the app's storage in system settings or uninstalling the app. If you enable Health Connect writing, OpiLink also writes these data to Health Connect on your phone; you control that copy in Health Connect. OpiLink never reads from Health Connect.
+
 ## Permissions
 
-- **Apple Watch:** notifications (to show mirrored notifications), Bluetooth (to talk to your phone).
+- **Apple Watch:** notifications (to show mirrored notifications), Bluetooth (to talk to your phone), Health read access (optional, to sync your health data to your own phone).
 - **Android:** notification access (to read the notifications you choose to mirror), Bluetooth, calendar (optional, to show events and reminders on the watch), battery-optimization exemption (to keep the link running).
 
 ## Purchases
@@ -49,7 +51,7 @@ We don't sell, rent or share your data. Apart from Apple delivering pushes, no t
 
 ## Deleting your data
 
-Tap **Settings → Unpair** on the watch. The watch deletes its key and local data and tells the relay to delete your registration. Uninstalling the apps also deletes their local data.
+Tap **Settings → Unpair** on the watch. The watch deletes its key and local data and tells the relay to delete your registration. Uninstalling the apps also deletes their local data. Health samples stored on the phone can be deleted in the Android app (Health → Manage data), by clearing the Android app's storage in system settings, or by uninstalling the app.
 
 ## Children
 
@@ -71,7 +73,7 @@ Questions: open an issue at https://github.com/zw87652015/OpiConnect/issues or e
 
 # OpiLink 隐私政策
 
-最后更新：2026 年 11 月 4 日
+最后更新：2026 年 11 月 10 日
 
 OpiLink 由 Apple Watch App、安卓配套 App 和推送中转服务器组成，均由 Luojia Jiang（"我们"）运营。本政策说明 OpiLink 处理哪些数据以及处理目的。
 
@@ -98,16 +100,18 @@ OpiLink 由 Apple Watch App、安卓配套 App 和推送中转服务器组成，
 
 ## 经过但不保存的数据
 
-- **通知内容**（App 名称、标题、正文、可用操作及手机电量）到达中转服务器时已经加密。服务器无法解密，会立即转发给 APNs，且不会保存。推送送达由 Apple 依据其隐私政策处理。
+- **通知内容**（App 名称、标题、正文、发送人头像、可用操作及手机电量）到达中转服务器时已经加密。服务器无法解密，会立即转发给 APNs，且不会保存。推送送达由 Apple 依据其隐私政策处理。
 - **IP 地址**仅在内存中短暂用于防滥用（频率限制），不会写入 App 日志。标准的 Web 服务器日志可能出于安全和运维目的短期记录连接元数据。
 
 ## 只保存在你设备上的数据
 
 日历日程、音乐与播放信息、查找手机指令、回复和清除操作，只通过加密蓝牙在手机和手表之间传输。收到的通知保存在手表上，直到你清除通知或解除配对。
 
+如果你开启健康同步，从 Apple 健康读取的活动、心脏、呼吸、睡眠、活动能力、听力、正念、心理状态和体能训练样本只会通过加密蓝牙从手表传送到你自己配对的手机，不经过中转服务器，也绝不会发送给我们。样本保存在安卓 App 的私有存储中。你可以在配套 App 中（健康 → 管理数据）按类别、日期范围或全部删除，也可以在系统设置中清除应用存储或卸载应用。如果你启用写入 Health Connect，OpiLink 还会把这些数据写入手机上的 Health Connect；那份副本由你在 Health Connect 中控制。OpiLink 从不读取 Health Connect。
+
 ## 权限
 
-- **Apple Watch：** 通知（显示同步的通知）、蓝牙（与手机通信）。
+- **Apple Watch：** 通知（显示同步的通知）、蓝牙（与手机通信）、健康读取权限（可选，用于把健康数据同步到你自己的手机）。
 - **安卓：** 通知使用权（读取你要同步的通知）、蓝牙、日历（可选，用于在手表上显示日程和提醒）、忽略电池优化（保持连接）。
 
 ## 购买
@@ -120,7 +124,7 @@ OpiLink 由 Apple Watch App、安卓配套 App 和推送中转服务器组成，
 
 ## 删除数据
 
-在手表上点按**设置 → 解除配对**。手表会删除密钥和本地数据，并通知中转服务器删除你的注册信息。卸载 App 也会删除其本地数据。
+在手表上点按**设置 → 解除配对**。手表会删除密钥和本地数据，并通知中转服务器删除你的注册信息。卸载 App 也会删除其本地数据。手机上保存的健康样本可在安卓 App 中删除（健康 → 管理数据），也可通过系统设置清除安卓 App 的存储或卸载 App 删除。
 
 ## 儿童
 

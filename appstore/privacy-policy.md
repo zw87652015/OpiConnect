@@ -1,6 +1,6 @@
 # OpiLink Privacy Policy
 
-Last updated: 10 November 2026
+Last updated: 1 December 2026
 
 OpiLink consists of an Apple Watch app, an Android companion app, and a push relay server, all operated by Luojia Jiang ("we"). This policy explains what data OpiLink handles and why.
 
